@@ -1,0 +1,15 @@
+{
+  "name": "filesystem-project-quota-enforcement-validator",
+  "version": "1.0.0",
+  "description": "Simulated validator for project quota attribution with directory inheritance, rename, delayed allocation and hard links",
+  "type": "module",
+  "main": "src/engine.js",
+  "scripts": {
+    "test": "node --test",
+    "validate": "node src/cli.js"
+  },
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "license": "MIT"
+}

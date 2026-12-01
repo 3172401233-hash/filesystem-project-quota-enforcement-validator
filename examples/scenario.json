@@ -1,0 +1,20 @@
+{
+  "projects": {
+    "100": { "blockHard": 16, "inodeHard": 8 },
+    "200": { "blockHard": 8, "inodeHard": 8 }
+  },
+  "inodes": [
+    { "ino": 1, "type": "dir", "parent": null, "project": 100 },
+    { "ino": 2, "type": "dir", "parent": null, "project": 200 },
+    { "ino": 10, "type": "dir", "parent": 1 },
+    { "ino": 11, "type": "file", "parent": 10 }
+  ],
+  "events": [
+    { "type": "write", "ino": 11, "blocks": 4, "thread": "t1" },
+    { "type": "rename", "ino": 10, "newParent": 2 },
+    { "type": "allocate", "ino": 11 },
+    { "type": "link", "ino": 11, "dir": 1 },
+    { "type": "write", "ino": 11, "blocks": 6, "thread": "t2" },
+    { "type": "allocate", "ino": 11 }
+  ]
+}
